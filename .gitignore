@@ -1,0 +1,59 @@
+# Python bytecode and distribution files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ChromaDB / SQLite databases and lock files
+**/chroma.sqlite3
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.db
+*.db-journal
+*.sqlite
+
+# Virtual Environments (Local dependencies)
+.venv/
+venv/
+ENV/
+env/
+target/
+.conda/
+.pytest_cache/
+
+# Environments and Secrets (API Keys, Tokens)
+.env
+.env.local
+.env.*.local
+*.env
+*.pem
+*.key
+secrets.toml
+
+# IDE and Editors (VS Code, PyCharm)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
